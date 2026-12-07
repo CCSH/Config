@@ -4,6 +4,10 @@
 "epg":[
 "http://epg.51zmt.top:8000/api/diyp/"
 ],
+"danmu":[
+"https://danmu.iyo.us.ci/theft-dastardly-prognosis-hula-agenda2-dropkick",
+"https://dm.ljiaovm.com/luosen"
+]
 "logo":"https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png",
 "epg_xml":"https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/e.xml.gz",
 "line":[
