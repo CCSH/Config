@@ -1,5 +1,5 @@
 {
-"spider":"https://ghfast.top/https://raw.githubusercontent.com/CCSH/Config/refs/heads/dev/1.jar",
+"spider":"https://ghfast.top/https://raw.githubusercontent.com/CCSH/Config/refs/heads/dev/1.jar;md5;09a3c5526aa8a60fc0f2d873afc7338e",
 "lives":[
 {"name":"默认","type":0,"url":"https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live_lite.txt"},
 {"name":"完整","type":0,"url":"https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.txt"},
