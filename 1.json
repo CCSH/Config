@@ -35,8 +35,7 @@
 {"api":"csp_FirstAid","key":"急救教学(爬)","type":3,"name":"急救教学(爬)"},
 {"api":"csp_Local","key":"本地文件","type":3,"name":"本地文件"},
 {"api":"csp_AList","key":"AList","name":"AList","type":3,"ext":"https://ghfast.top/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/alist.json"},
-{"key":"飘零电影","name":"飘零电影","type":1,"api":"https://p2100.net/api.php/provide/vod"},
-{"key":"快龙影视","name":"快龙影视","type":0,"api":"https://lz.118318.xyz/api.php/provide/vod/at/xml"},
+
 {"key":"猫眼","name":"猫眼","type":1,"api":"https://api.maoyanapi.top/api.php/provide/vod"},
 {"key":"无忧影视","name":"无忧影视","type":1,"api":"https://www.wyvod.com/api.php/provide/vod/"},
 {"key":"电影天堂","name":"电影天堂","type":1,"api":"http://caiji.dyttzyapi.com/api.php/provide/vod/?ac=list"},
@@ -142,7 +141,6 @@
 {"key":"无尽资源","name":"无尽资源","type":1,"api":"https://api.wujinapi.com/api.php/provide/vod/"},
 {"key":"樱花2","name":"樱花2","type":1,"api":"https://yhzy.cc/api.php/provide/vod/"},
 {"key":"闪电","name":"闪电","type":1,"api":"http://shandianzy.cc/api.php/provide/vod/"},
-{"key":"飘零影院","name":"飘零影院","type":1,"api":"https://p2100.net/api.php/provide/vod/"},
 	
 {"api":"csp_AppYs","ext":"http://38.47.213.61:41271/mogai_api.php/v1.vod","key":"闪影(M)","name":"闪影(M)","type":3},
 {"api":"csp_AppYs","ext":"http://m51.gotto.top/api.php/v1.vod","key":"林中小屋(M)","name":"林中小屋(M)","type":3},
