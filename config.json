@@ -1,15 +1,15 @@
 {
 "ver":"",
-"download":"https://ghfast.top/https://raw.githubusercontent.com/CCSH/Config/refs/heads/dev/1.apk",
+"download":"https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/Config/refs/heads/dev/1.apk",
 "epg":[
 "http://epg.51zmt.top:8000/api/diyp/"
 ],
 "danmu":[
 ],
-"logo":"https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png",
-"epg_xml":"https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/e.xml.gz",
+"logo":"https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png",
+"epg_xml":"https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/e.xml.gz",
 "line":[
-{"name":"小苹果","url":"https://ghfast.top/https://raw.githubusercontent.com/redscarful/xpg/refs/heads/main/xpg2.json"},
+{"name":"小苹果","url":"https://gh-proxy.com/https://raw.githubusercontent.com/redscarful/xpg/refs/heads/main/xpg2.json"},
 {"name":"王二小","url":"https://9280.kstore.vip/aiwex.json"},
    {
       "url": "https://6800.kstore.vip/fish.json",
