@@ -1,9 +1,9 @@
 {
-"spider":"https://ghfast.top/https://raw.githubusercontent.com/CCSH/Config/refs/heads/dev/1.jar;md5;09a3c5526aa8a60fc0f2d873afc7338e",
+"spider":"https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/Config/refs/heads/dev/1.jar;md5;09a3c5526aa8a60fc0f2d873afc7338e",
 "lives":[
-{"name":"默认","type":0,"url":"https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live_lite.txt"},
-{"name":"完整","type":0,"url":"https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.txt"},
-{"name":"轮播","type":0,"url":"https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live_platforms.m3u"}
+{"name":"默认","type":0,"url":"https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live_lite.txt"},
+{"name":"完整","type":0,"url":"https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.txt"},
+{"name":"轮播","type":0,"url":"https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live_platforms.m3u"}
 ],
 "sites":[
 {"api":"csp_Huya","key":"虎牙(爬)","type":3,"name":"虎牙(爬)"},
@@ -31,10 +31,10 @@
 {"api":"csp_Xunlei8","key":"迅雷吧(爬)","type":3,"name":"迅雷吧(爬)"},
 {"api":"csp_TvDy","key":"电影天堂(爬)","type":3,"name":"电影天堂(爬)"},
 {"api":"csp_Xl720","key":"迅雷电影天堂(爬)","type":3,"name":"迅雷电影天堂(爬)"},
-{"api":"py_","ext":"https://ghfast.top/https://raw.githubusercontent.com/CCSH/Config/refs/heads/dev/PY/py_cctv.py","key":"cctv(PY)","type":3,"name":"cctv(PY)"},
+{"api":"py_","ext":"https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/Config/refs/heads/dev/PY/py_cctv.py","key":"cctv(PY)","type":3,"name":"cctv(PY)"},
 {"api":"csp_FirstAid","key":"急救教学(爬)","type":3,"name":"急救教学(爬)"},
 {"api":"csp_Local","key":"本地文件","type":3,"name":"本地文件"},
-{"api":"csp_AList","key":"AList","name":"AList","type":3,"ext":"https://ghfast.top/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/alist.json"},
+{"api":"csp_AList","key":"AList","name":"AList","type":3,"ext":"https://gh-proxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/alist.json"},
 
 {"key":"猫眼","name":"猫眼","type":1,"api":"https://api.maoyanapi.top/api.php/provide/vod"},
 {"key":"无忧影视","name":"无忧影视","type":1,"api":"https://www.wyvod.com/api.php/provide/vod/"},
