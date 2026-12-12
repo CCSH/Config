@@ -21,7 +21,7 @@
 {"api":"csp_Module","ext":"https://www.7itv.com/","key":"飘花播播(爬)","type":3,"name":"飘花播播(爬)"},
 {"api":"csp_Module","ext":"https://www.chok8.vip/","key":"Chok吧(爬)","type":3,"name":"Chok吧(爬)"},
 {"api":"csp_Module","ext":{"site":"https://fantuansjz.com/","category":"/sjvodtype/","detail":"/sjvoddetail/","player":"/sjvodplay/","search":"/sjvodsearch/-------------.html?wd=","filter":2},"key":"饭团影视(爬)","type":3,"name":"饭团影视(爬)"},	
-{"api":"csp_Module","ext":{"site":"https://findjbz.com/","category":"/fivodtype/","detail":"/fivoddetail/","player":"/fivodplay/","search":"/fivodsearch/-------------.html?wd=","filter":0},"key”:”追剧达人(爬)”,”type":3,"name":"追剧达人(爬)"},
+{"api":"csp_Module","ext":{"site":"https://findjbz.com/","category":"/fivodtype/","detail":"/fivoddetail/","player":"/fivodplay/","search":"/fivodsearch/-------------.html?wd=","filter":0},"key":"追剧达人(爬)","type":3,"name":"追剧达人(爬)"},
 {"api":"csp_Ysj","key":"异世界(爬)","type":3,"name":"异世界(爬)"},
 {"api":"csp_Dm84","key":"动漫巴士(爬)","type":3,"name":"动漫巴士(爬)"},
 {"api":"csp_Ikanbot","key":"爱看机器人(爬)","type":3,"name":"爱看机器人(爬)"},
