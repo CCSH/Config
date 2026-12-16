@@ -92,6 +92,13 @@
         },
         {
             "api": "csp_Module",
+            "ext": "https://www.77dpw.vip/",
+            "key": "大片网(爬)",
+            "type": 3,
+            "name": "大片网(爬)"
+        },
+        {
+            "api": "csp_Module",
             "ext": "https://www.mtyy4.cc/",
             "key": "麦田影院(爬)",
             "type": 3,
