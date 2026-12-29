@@ -277,7 +277,7 @@
 {"key":"OK资源","name":"OK资源","type":0,"api":"http://api.okzyw.net/api.php/provide/vod/from/okm3u8/at/xml","playUrl":"https://jiexi.okzyw.org/m3u8/?url="},
 {"key":"豆瓣资源","name":"豆瓣资源","type":0,"api":"https://caiji.dbzy5.com/api.php/provide/vod/from/dbm3u8/at/xml/","playUrl":"https://dbzy99.com:699/?url="},
 {"key":"猫眼影视","name":"猫眼影视","type":0,"api":"https://api.maoyanapi.top/api.php/provide/vod/at/xml/","playUrl":"https://jx.maoyanjx.top/player/?url="},
-{"key":"艾旦","name":"艾旦","type":1,"api":"https://www.lovedan.net/api.php/provide/vod/"},
+{"key":"艾旦影视","name":"艾旦影视","type":1,"api":"https://www.lovedan.net/api.php/provide/vod/"},
 {"api": "http://www.zitv.cc/api.php/provide/vod","key": "橘猫影视","name": "橘猫影视","type": 1},
         {
             "api": "csp_AppYs",
