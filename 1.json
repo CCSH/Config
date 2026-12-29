@@ -234,6 +234,8 @@
             "type": 3,
             "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/alist.json"
         },
+        
+{"key":"淘片","name":"淘片","type":1,"api":"https://taopianapi.com/cjapi/mc10/vod/json.html"},
 {"key":"优质资源","name":"优质资源","type":1,"api":"https://api.yyzy-tv.vip/inc/api_mac10_all.php"},
 {"key":"无水印资源","name":"无水印资源","type":1,"api":"https://api.wsyzy.net/api.php/provide/vod","playUrl":"https://wsyzy.top/m3u8/?url="},
 {"key":"非凡资源","name":"非凡资源","type":1,"api":"https://api.ffzyapi.com/api.php/provide/vod","playUrl":"https://ffzyplayer.com/?url="},
