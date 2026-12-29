@@ -1,5 +1,5 @@
 {
-    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/Config/refs/heads/dev/1.jar;md5;df58f641c0740a88026a69dceeddfa0d",
+    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/Config/refs/heads/dev/1.jar;md5;ed1ece4cd1109e31d32b804bba914d50",
     "config": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/Config/refs/heads/dev/config.json",
     "lives": [
         {
@@ -319,13 +319,6 @@
             "ext": "http://www.51zhuiju.cc/api.php/app/",
             "key": "51追剧网(M)",
             "name": "51追剧网(M)",
-            "type": 3
-        },
-        {
-            "api": "csp_AppYs",
-            "ext": "https://www.fxys.fun/api.php/v1.vod",
-            "key": "霏雪影视(M)",
-            "name": "霏雪影视(M)",
             "type": 3
         },
         {
